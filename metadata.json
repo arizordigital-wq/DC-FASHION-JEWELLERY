@@ -1,0 +1,6 @@
+{
+  "name": "DC Fashion Jewellery",
+  "description": "Royal Indian heritage meets contemporary fashion jewellery at Crystal Plaza, Malad West, Mumbai. Explore bridal sets, American Diamond jewellery, earrings, necklaces, bangles, and rings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
